@@ -1,52 +1,49 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Sougata Bhunia</h1>
+<p align="center"><img src="assets/banner.svg" alt="Sougata Bhunia: optical metrology, Mueller-matrix ellipsometry, RCWA" width="100%"></p>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<img src="assets/portrait.jpg" alt="Sougata Bhunia" width="150" align="right">
 
-## 📌 About Me
-- 💡 <em>✏️ A sentence about you and what you do.</em>
+**PhD researcher in optical metrology** · Precision Metrology Lab, National Taiwan University · advisor Prof. Liang-Chia Chen
 
-## 📊 GitHub Stats & Trophies
+I measure semiconductor structures smaller than the light used to see them.
+
+[Website](https://sougataresearch.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/sougata-bhunia85) · d14k46004@ntu.edu.tw
+
+<br clear="right">
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated illustration of a person working at a desk" width="100%" />
+
+## Research
+
+- **Imaging Mueller-matrix micro-ellipsometry (IMMSE)** for through-silicon vias (TSV) and other high-aspect-ratio structures in advanced packaging. The instrument works at normal incidence and records both the image plane and the back focal plane.
+- **Optical critical dimension (OCD) metrology:** recovering the width, height and sidewall angle of sub-wavelength structures by inverting a rigorous coupled-wave analysis (RCWA) model.
+- **Forward and inverse modelling:** my own GPU-accelerated RCWA solver, checked against Ansys Lumerical and published benchmarks, and a global sensitivity analysis to choose measurement conditions in which the parameters can be told apart.
+- **Physics-informed AI super-resolution** for optical inspection.
+
+## Tools
+
+Python (NumPy, SciPy, PyTorch) · MATLAB · RCWA · Ansys Lumerical · Zemax OpticStudio · spectroscopic ellipsometry · LaTeX · Git
+
+## GitHub activity
+
 <p align="center">
-  <!-- <img src="https://www.gitskins.com/api/section/stats?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="jyotirmay-ai's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=jyotirmay-ai&theme=nightowl&hide_border=true&cache_seconds=86400" alt="jyotirmay-ai's GitHub Streak"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=sougataresearch&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="GitHub stats for sougataresearch" height="165">
+  <img src="https://streak-stats.demolab.com/?user=sougataresearch&hide_border=true&theme=transparent" alt="GitHub contribution streak for sougataresearch" height="165">
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="Jyotirmay Biswas's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=jyotirmay-ai&theme=github-dark&mode=dark" alt="jyotirmay-ai's Activity Graph" />
-</p>
+## Education
 
-## 🛠️ Languages & Tools
+- PhD, Nanoengineering and Nanoscience, National Taiwan University (2026 – 2031, expected)
+- M.Sc., Electronics Science, Jadavpur University. Thesis on lead-free high-entropy perovskite oxides
+- B.Sc. (Hons.), Physics, University of Calcutta
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+## Code
 
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+Most of my research code stays private until the work is published.
 
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+## Contact
 
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+- Website: [sougataresearch.github.io/portfolio](https://sougataresearch.github.io/portfolio/)
+- LinkedIn: [linkedin.com/in/sougata-bhunia85](https://linkedin.com/in/sougata-bhunia85)
+- Email: d14k46004@ntu.edu.tw (university) · sougata.jadavpur.university605@gmail.com
 
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/jyotirmay-biswas" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Jyotirmay%20Biswas" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Jyotirmay Biswas</sub></p>
+Open to research collaboration and 2027 internships.
