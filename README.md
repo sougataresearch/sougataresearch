@@ -16,7 +16,7 @@ I measure semiconductor structures smaller than the light used to see them.
 
 - **Imaging Mueller-matrix micro-ellipsometry (IMMSE)** for through-silicon vias (TSV) and other high-aspect-ratio structures in advanced packaging. The instrument works at normal incidence and records both the image plane and the back focal plane.
 - **Optical critical dimension (OCD) metrology:** recovering the width, height and sidewall angle of sub-wavelength structures by inverting a rigorous coupled-wave analysis (RCWA) model.
-- **Forward and inverse modelling:** my own GPU-accelerated RCWA solver, checked against Ansys Lumerical and published benchmarks, and a global sensitivity analysis to choose measurement conditions in which the parameters can be told apart.
+- **Forward and inverse modelling:** an RCWA solver I am writing in Python (NumPy/SciPy) for thin films, 1D gratings and 2D-patterned layers, validated against the S4 reference solver, Ansys Lumerical and published benchmarks, with a clean-room reimplementation under way. Plus a global sensitivity analysis to choose measurement conditions in which the parameters can be told apart.
 - **Physics-informed AI super-resolution** for optical inspection.
 
 ## Tools
