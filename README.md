@@ -1,8 +1,14 @@
-# Sougata Bhunia
+<p align="center"><img src="assets/banner.svg" alt="Sougata Bhunia: optical metrology, Mueller-matrix ellipsometry, RCWA" width="100%"></p>
+
+<img src="assets/portrait.jpg" alt="Sougata Bhunia" width="150" align="right">
 
 **PhD researcher in optical metrology** · Precision Metrology Lab, National Taiwan University · advisor Prof. Liang-Chia Chen
 
 I measure semiconductor structures smaller than the light used to see them.
+
+[Website](https://sougataresearch.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/sougata-bhunia85) · d14k46004@ntu.edu.tw
+
+<br clear="right">
 
 ## Research
 
@@ -14,6 +20,13 @@ I measure semiconductor structures smaller than the light used to see them.
 ## Tools
 
 Python (NumPy, SciPy, PyTorch) · MATLAB · RCWA · Ansys Lumerical · Zemax OpticStudio · spectroscopic ellipsometry · LaTeX · Git
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sougataresearch&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="GitHub stats for sougataresearch" height="165">
+  <img src="https://streak-stats.demolab.com/?user=sougataresearch&hide_border=true&theme=transparent" alt="GitHub contribution streak for sougataresearch" height="165">
+</p>
 
 ## Education
 
@@ -29,6 +42,6 @@ Most of my research code stays private until the work is published.
 
 - Website: [sougataresearch.github.io/portfolio](https://sougataresearch.github.io/portfolio/)
 - LinkedIn: [linkedin.com/in/sougata-bhunia85](https://linkedin.com/in/sougata-bhunia85)
-- Email: d14k46004@ntu.edu.tw
+- Email: d14k46004@ntu.edu.tw (university) · sougata.jadavpur.university605@gmail.com
 
 Open to research collaboration and 2027 internships.

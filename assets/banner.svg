@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Sougata Bhunia: optical metrology, Mueller-matrix ellipsometry, RCWA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a2540"/>
+      <stop offset="1" stop-color="#0e3358"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fd3ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#8fd3ff" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <!-- grating (periodic lines on a substrate) -->
+  <rect x="760" y="196" width="400" height="34" fill="#163e66"/>
+  <g fill="#2a5f8f">
+    <rect x="772" y="168" width="22" height="28"/><rect x="822" y="168" width="22" height="28"/>
+    <rect x="872" y="168" width="22" height="28"/><rect x="922" y="168" width="22" height="28"/>
+    <rect x="972" y="168" width="22" height="28"/><rect x="1022" y="168" width="22" height="28"/>
+    <rect x="1072" y="168" width="22" height="28"/><rect x="1122" y="168" width="22" height="28"/>
+  </g>
+  <!-- incident beam and diffraction orders -->
+  <path d="M760 20 L958 166" stroke="url(#beam)" stroke-width="6" stroke-linecap="round"/>
+  <g stroke="#8fd3ff" stroke-width="2" stroke-linecap="round" fill="none">
+    <path d="M958 166 L1150 30" stroke-opacity="0.9"/>
+    <path d="M958 166 L1080 20" stroke-opacity="0.55"/>
+    <path d="M958 166 L1190 92" stroke-opacity="0.4"/>
+  </g>
+  <!-- polarization ellipse -->
+  <g transform="translate(842 70) rotate(36)">
+    <ellipse rx="40" ry="17" fill="none" stroke="#ff5c8a" stroke-width="2.5"/>
+    <path d="M40 0 l-7 -6 m7 6 l-8 4" stroke="#ff5c8a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- text -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="56" y="104" fill="#ffffff" font-size="52" font-weight="600">Sougata Bhunia</text>
+    <text x="58" y="146" fill="#8fd3ff" font-size="22">Optical metrology · Mueller-matrix ellipsometry · RCWA</text>
+    <text x="58" y="188" fill="#c9d6e3" font-size="18">PhD researcher, Precision Metrology Lab, National Taiwan University</text>
+  </g>
+</svg>
